@@ -1,0 +1,11 @@
+mode,field,tasks_with_all_4,mean_task_spearman,top1_match
+base,comprehensiveness,15,,0.4
+base,insight,15,,0.2
+base,instruction_following,15,-0.13837106807227373,0.2
+base,readability,15,,0.26666666666666666
+base,overall_score,15,-0.35868789237326104,0.2
+lora,comprehensiveness,15,0.5886983077405438,0.7333333333333333
+lora,insight,15,0.5330709118079856,0.6666666666666666
+lora,instruction_following,15,0.39433781963843967,0.4
+lora,readability,15,0.3228849361807712,0.4
+lora,overall_score,15,0.5066666666666666,0.5333333333333333
