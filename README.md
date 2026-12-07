@@ -10,9 +10,13 @@ Course project on judge sensitivity in [DeepResearch Bench](https://arxiv.org/ab
 ## Qwen3-1.7B training
 
 [Open the Qwen3-1.7B training notebook](qwen3_1_7b.ipynb) for the fine-tuning and evaluation workflow.
+<a href="https://colab.research.google.com/drive/1r4AEZ9AqndsNu3u0SszEEABjmM5Fr90b">
+  <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open the official-reference rerun in Colab">
+</a>
 
 ## Repository contents
 
-- `qwen3_1_7b.ipynb` — Qwen3-1.7B training and evaluation
-- `results_*` — judge evaluation outputs
+- `STATS425_Qwen_GPT55_RACE_official_reference/` — official-reference Qwen results used in the final report
+- `qwen3_1_7b.ipynb` — original Qwen3-1.7B training and evaluation notebook
+- `results_*/` — off-the-shelf judge evaluation outputs
 - `exp_*.py` and `*-race-judge.py` — experiment and analysis scripts
