@@ -9,7 +9,7 @@ Course project on judge sensitivity in [DeepResearch Bench](https://arxiv.org/ab
 
 ## Qwen3-1.7B training
 
-[View the official-reference notebook on GitHub](Qwen3_RACE_Official_Reference.ipynb)
+[View the official-reference notebook](Qwen3_RACE_Official_Reference.ipynb)
 
 
 ## Repository contents
