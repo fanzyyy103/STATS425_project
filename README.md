@@ -9,10 +9,10 @@ Course project on judge sensitivity in [DeepResearch Bench](https://arxiv.org/ab
 
 ## Qwen3-1.7B training
 
-Open the official-reference rerun in Colab to reproduce the results in the final report.
+[View the official-reference notebook on GitHub](qwen3_1_7b_official_reference.ipynb)
 
-<a href="https://colab.research.google.com/drive/1r4AEZ9AqndsNu3u0SszEEABjmM5Fr90b">
-  <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open the official-reference rerun in Colab">
+<a href="https://colab.research.google.com/github/fanzyyy103/STATS425_project/blob/main/qwen3_1_7b_official_reference.ipynb">
+  <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open the official-reference notebook in Colab">
 </a>
 
 ## Repository contents
